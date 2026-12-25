@@ -216,6 +216,18 @@ body[data-scene="5"] h1{
   align-items:center;
   white-space:normal;
   text-align:center;
+  width:max-content;
+  max-width:92vw;
+}
+body[data-scene="5"] h1 span{
+  display:block;
+  white-space:nowrap;
+}
+body[data-scene="5"] h1 em{
+  display:inline;
+}
+@media(max-width:520px),(max-aspect-ratio: 11/10){
+  body[data-scene="5"] h1{font-size:min(8.1vw,6.6vh)}
 }
 body[data-scene="5"] h1 .to{
   display:block;
