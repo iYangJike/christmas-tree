@@ -210,12 +210,23 @@ body.side #wish{font-size:min(1.45vw,2.35vh)}
 
 
 /* 单款：粉色粒子 + 署名 */
+body[data-scene="5"] h1{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  white-space:normal;
+  text-align:center;
+}
 body[data-scene="5"] h1 .to{
   display:block;
+  width:max-content;
+  margin-left:auto;
+  margin-right:auto;
+  text-align:center;
   font:inherit;
   font-size:.36em;
   line-height:1.15;
-  margin:0 0 .1em;
+  margin:0 auto .1em;
   letter-spacing:.06em;
   color:inherit;
   text-shadow:0 0 .07em color-mix(in srgb,var(--glimmer),transparent 73%),0 0 .3em color-mix(in srgb,var(--glimmer),transparent 67%),0 0 .75em color-mix(in srgb,var(--glimmer),transparent 83%);
